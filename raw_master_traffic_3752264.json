@@ -1,0 +1,65 @@
+[
+  {
+    "traffic_id": "T001",
+    "sensor_id": "S001",
+    "zone_id": "Z001",
+    "vehicle_count": 45,
+    "avg_speed": 52,
+    "timestamp": "2025-11-20T10:00:00"
+  },
+  {
+    "traffic_id": "T002",
+    "sensor_id": "S002",
+    "zone_id": "Z001",
+    "vehicle_count": "",
+    "avg_speed": 38,
+    "timestamp": "2025-11-20T10:05:00"
+  },
+  {
+    "traffic_id": "T003",
+    "sensor_id": "S003",
+    "zone_id": "",
+    "vehicle_count": 55,
+    "avg_speed": 60,
+    "timestamp": null
+  },
+  {
+    "traffic_id": "T004",
+    "sensor_id": "S004",
+    "vehicle_count": 40,
+    "avg_speed": "50",
+    "timestamp": "2025-11-20T10:15:00"
+  },
+  {
+    "traffic_id": "T005",
+    "sensor_id": "S005",
+    "zone_id": "Z002",
+    "vehicle_count": 30,
+    "avg_speed": 48,
+    "timestamp": ""
+  },
+  {
+    "traffic_id": "T006",
+    "sensor_id": "S006",
+    "zone_id": "Z003",
+    "vehicle_count": null,
+    "avg_speed": 41,
+    "timestamp": "2025-11-20T10:25:00"
+  },
+  {
+    "traffic_id": "T007",
+    "sensor_id": "S007",
+    "zone_id": "Z003",
+    "vehicle_count": 39,
+    "avg_speed": -5,
+    "timestamp": "2025-11-20T10:30:00"
+  },
+  {
+    "traffic_id": "T008",
+    "sensor_id": "S008",
+    "zone_id": "Z004",
+    "vehicle_count": 60,
+    "avg_speed": 55,
+    "timestamp": "2025-11-20T10:35:00"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "traffic_id": "T001",
+    "sensor_id": "S001",
+    "zone_id": "Z001",
+    "vehicle_count": 45,
+    "avg_speed": 52.0,
+    "timestamp": "2025-11-20T10:00:00"
+  },
+  {
+    "traffic_id": "T004",
+    "sensor_id": "S004",
+    "zone_id": "UNKNOWN",
+    "vehicle_count": 40,
+    "avg_speed": 50.0,
+    "timestamp": "2025-11-20T10:15:00"
+  },
+  {
+    "traffic_id": "T008",
+    "sensor_id": "S008",
+    "zone_id": "Z004",
+    "vehicle_count": 60,
+    "avg_speed": 55.0,
+    "timestamp": "2025-11-20T10:35:00"
+  }
+]

@@ -1,0 +1,4 @@
+traffic_id,sensor_id,zone_id,vehicle_count,avg_speed,timestamp
+T001,S001,Z001,45,52.0,2025-11-20T10:00:00
+T004,S004,UNKNOWN,40,50.0,2025-11-20T10:15:00
+T008,S008,Z004,60,55.0,2025-11-20T10:35:00
